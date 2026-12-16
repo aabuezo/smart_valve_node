@@ -79,7 +79,21 @@ idf.py build
 idf.py -p /dev/ttyUSB0 flash monitor
 ```
 
-Reemplaza `/dev/ttyUSB0` por el puerto de la placa. Para limpiar la configuración y la compilación:
+`idf.py build` genera los artefactos en `build/`, incluido el firmware
+principal `build/smart_valve_node.bin`, el bootloader
+`build/bootloader/bootloader.bin` y la tabla de particiones
+`build/partition_table/partition-table.bin`. El comando `flash` usa esos
+artefactos automáticamente; no es necesario copiar el `.bin` al repositorio.
+
+Reemplaza `/dev/ttyUSB0` por el puerto de la placa. Si sólo necesitas generar
+el `.bin` sin flashear:
+
+```bash
+idf.py build
+ls -lh build/smart_valve_node.bin
+```
+
+Para limpiar la configuración y la compilación:
 
 ```bash
 idf.py fullclean

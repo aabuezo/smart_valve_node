@@ -1,0 +1,32 @@
+# ESP-IDF / CMake build output
+build/
+sdkconfig.old
+sdkconfig.*.old
+
+# Local ESP-IDF configuration and secrets
+# Keep sdkconfig.defaults versioned; sdkconfig may contain Wi-Fi credentials.
+sdkconfig
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test and tool logs
+*.log

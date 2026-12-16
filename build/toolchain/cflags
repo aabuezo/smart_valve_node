@@ -1,3 +1,0 @@
--march=rv32imac_zicsr_zifencei_zaamo_zalrsc
-"-specs=/home/aabuezo/code/esp32/smart_valve_node/build/specs/picolibc.specs"
--D__PICOLIBC_ERRNO_FUNCTION=__errno
