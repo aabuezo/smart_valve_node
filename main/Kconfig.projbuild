@@ -1,0 +1,17 @@
+menu "Smart Valve Configuration"
+    config APP_WIFI_SSID
+        string "WiFi SSID"
+        default "MiRedWiFi"
+
+    config APP_WIFI_PASSWORD
+        string "WiFi Password"
+        default "MiClave123"
+
+    config APP_MQTT_BROKER_URI
+        string "MQTT Broker URI"
+        default "mqtt://192.168.1.50:1883"
+
+    config APP_DEVICE_ID
+        string "Device ID"
+        default "esp32c6_valve_01"
+endmenu

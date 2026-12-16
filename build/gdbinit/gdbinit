@@ -1,0 +1,2 @@
+source /home/aabuezo/code/esp32/smart_valve_node/build/gdbinit/symbols
+source /home/aabuezo/code/esp32/smart_valve_node/build/gdbinit/connect
